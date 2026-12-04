@@ -3,7 +3,7 @@ title: "Borrowed Turns: shadow-director visual exploration"
 date: 2026-07-02
 status: completed
 tags: [borrowed-turns, concept-art, shadow-puppets, visual-exploration]
-related: [.lore/work/games/borrowed-turns/design/art/visual-systems-direction.md, .lore/work/games/borrowed-turns/experiments/002-shadow-paper/record.md]
+related: [.lore/work/games/borrowed-turns/design/art/visual-systems-direction.md, .lore/work/games/borrowed-turns/experiments/002-shadow-paper.md]
 ---
 
 # Borrowed Turns: shadow-director visual exploration

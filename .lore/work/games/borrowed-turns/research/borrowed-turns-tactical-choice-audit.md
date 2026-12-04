@@ -3,7 +3,7 @@ title: Borrowed Turns tactical choice audit
 date: 2026-11-17
 status: draft
 tags: [borrowed-turns, tactical-decisions, capture-shine, encounter-design]
-related: [.lore/work/games/borrowed-turns/research/borrowed-turns-tactics-puzzles-and-time.md, .lore/work/games/borrowed-turns/experiments/005-opponent-library/record.md, .lore/work/games/borrowed-turns/experiments/004-switcher/record.md]
+related: [.lore/work/games/borrowed-turns/research/borrowed-turns-tactics-puzzles-and-time.md, .lore/work/games/borrowed-turns/experiments/005-opponent-library.md, .lore/work/games/borrowed-turns/experiments/004-switcher.md]
 ---
 
 # Borrowed Turns tactical choice audit

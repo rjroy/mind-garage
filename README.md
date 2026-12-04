@@ -23,19 +23,19 @@ godot --path games/borrowed-turns
 godot --path games/borrowed-turns -- --encounter=switcher-b
 ```
 
-The candidate uses **3 shared AP per turn**: a cardinal step, arming Capture, or Shine costs 1 AP. Armed Capture acquires the next enemy attack that hits you **after its normal damage and effects**; it does not cancel danger. Shine repeatedly uses the held ability without consuming it. Holding has no expiry or backlash, but defeating its source removes the ability. The Switcher locks one cell, exchanges positions with its occupant, then deals damage. B retains its three-wide shove. Reaching zero AP does not advance time. See the [play instructions](games/borrowed-turns/README.md), [Switcher record](.lore/work/games/borrowed-turns/experiments/004-switcher/record.md) and [earlier active-fight record](.lore/work/games/borrowed-turns/experiments/003-active-opponents/record.md).
+The candidate uses **3 shared AP per turn**: a cardinal step, arming Capture, or Shine costs 1 AP. Armed Capture acquires the next enemy attack that hits you **after its normal damage and effects**; it does not cancel danger. Shine repeatedly uses the held ability without consuming it. Holding has no expiry or backlash, but defeating its source removes the ability. The Switcher locks one cell, exchanges positions with its occupant, then deals damage. B retains its three-wide shove. Reaching zero AP does not advance time. See the [play instructions](games/borrowed-turns/README.md), [Switcher retrospective](.lore/work/games/borrowed-turns/experiments/004-switcher.md) and [Active Opponents retrospective](.lore/work/games/borrowed-turns/experiments/003-active-opponents.md).
 
 This is a mechanic prototype, not a finished roguelite or a validated progression system. Ronald reports the 5×5 armed-Capture/reusable-Shine fight at `744fca3` felt good, engaging and puzzle-like, but not particularly replayable as the same encounter. That is positive engagement evidence from one player, not run retention or a general enjoyment result. Normal launch now uses the accepted **7×7 Stage extent** from `8275a48`, without edge coordinate labels or smaller actors. Combat rules and stats are unchanged; layout acceptance is not a new balance claim. The [Curtain Call narrative direction](.lore/work/games/borrowed-turns/design/narrative/curtain-call-narrative-brief.md) supplies context, not an exhaustive mechanics specification.
 
 The accepted A+B fight remains available with `--encounter=two-pursuers`. Encounter choices share the same rules and Stage. Mechanical feasibility does not establish enjoyment.
 
-The first six-variant prototype is preserved at source commit `fd8e91d`; it is not a parallel mode in the live game. Subsequent human feedback and the unlimited-capture/backlash direction are recorded in [design revision 02](.lore/work/games/borrowed-turns/experiments/001-hook-discovery/design-revision-02.md), with provisional [executable rules](.lore/work/games/borrowed-turns/experiments/001-hook-discovery/revision-02-executable-rules.md).
+The first six-variant prototype is preserved at source commit `fd8e91d`; it is not a parallel mode in the live game. The [Hook Discovery retrospective](.lore/work/games/borrowed-turns/experiments/001-hook-discovery.md#capture-bargains-and-revision-02) records the subsequent human feedback and the unlimited-capture/backlash design.
 
-The separate [revision-02 replay guide](.lore/work/games/borrowed-turns/experiments/001-hook-discovery/builds/revision-02/README.md) identifies checkpoint `009311b` and its recorded test results without replacing the first-build record. It predates the subsequent Invert removal; historical features are not current requirements. Generated archives and raw output are local, not required checkout files.
+The [revision-02 replay notes](.lore/work/games/borrowed-turns/experiments/001-hook-discovery.md#revision-02-replay) identify checkpoint `009311b` and its recorded test results. That checkpoint predates the subsequent Invert removal; historical features are not current requirements. Generated archives and raw output are local, not required checkout files.
 
 ### Accepted presentation baseline
 
-The [action-shadow experiment](.lore/work/games/borrowed-turns/experiments/002-shadow-paper/record.md) records the earlier primitive pilot, concept exploration, accepted stage/standees/Director and source-driven wavefronts. Ronald accepted the resulting visuals as sufficient not to detract from gameplay; `mind-garage-fy3` is closed. That is not a finished-art or enjoyment claim.
+The [Shadow Paper retrospective](.lore/work/games/borrowed-turns/experiments/002-shadow-paper.md) records the earlier primitive pilot, concept exploration, accepted stage/standees/Director and source-driven wavefronts. Ronald accepted the resulting visuals as sufficient not to detract from gameplay; `mind-garage-fy3` is closed. That is not a finished-art or enjoyment claim.
 
 ```bash
 godot --headless --editor --path games/borrowed-turns --import
@@ -44,7 +44,7 @@ godot --path games/borrowed-turns
 
 Stage is the sole presentation. The accepted art and shared board projection are unchanged by the active-opponent revision. Runtime puppet textures ship in the game; necessary preparation artwork and recipes live under `assets-source/`. No local experiment history is needed to play. See the [stage instructions](games/borrowed-turns/README.md#theatre-stage).
 
-The [opponent library](games/borrowed-turns/README.md#composing-opponents) offers six independent solo trials alongside Switcher, Switcher + B and Two pursuers. Choose one in the encounter selector or pass its ID with `--encounter`. The [trial record](.lore/work/games/borrowed-turns/experiments/005-opponent-library/record.md) separates mechanical checks from human play. Multi-fight runs and progression remain deferred.
+The [opponent library](games/borrowed-turns/README.md#composing-opponents) offers six independent solo trials alongside Switcher, Switcher + B and Two pursuers. Choose one in the encounter selector or pass its ID with `--encounter`. The [Opponent Library retrospective](.lore/work/games/borrowed-turns/experiments/005-opponent-library.md) separates mechanical checks from human play. Multi-fight runs and progression remain deferred.
 
 ## Shared foundations
 

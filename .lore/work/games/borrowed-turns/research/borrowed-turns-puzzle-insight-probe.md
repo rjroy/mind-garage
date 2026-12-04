@@ -3,7 +3,7 @@ title: Borrowed Turns puzzle insight probe
 date: 2026-11-17
 status: completed
 tags: [borrowed-turns, puzzle, tactical-decisions, research]
-related: [.lore/work/games/borrowed-turns/research/borrowed-turns-tactics-puzzles-and-time.md, .lore/work/games/borrowed-turns/experiments/004-switcher/record.md]
+related: [.lore/work/games/borrowed-turns/research/borrowed-turns-tactics-puzzles-and-time.md, .lore/work/games/borrowed-turns/experiments/004-switcher.md]
 ---
 
 # Borrowed Turns puzzle insight probe

@@ -3,7 +3,7 @@ title: Borrowed Turns tactics, puzzles and time
 date: 2026-11-17
 status: draft
 tags: [borrowed-turns, tactical-decisions, puzzles, time-pressure]
-related: [.lore/work/games/borrowed-turns/experiments/005-opponent-library/record.md, .lore/work/shared/research/what-makes-games-fun.md, .lore/work/shared/audience/player-brief.md]
+related: [.lore/work/games/borrowed-turns/experiments/005-opponent-library.md, .lore/work/shared/research/what-makes-games-fun.md, .lore/work/shared/audience/player-brief.md]
 ---
 
 # Borrowed Turns tactics, puzzles and time

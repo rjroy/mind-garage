@@ -52,7 +52,7 @@ On a hit, both actors exchange positions first, then the victim takes 1 damage. 
 
 The filled wash marks only the locked target cell. Hollow exchange pads and the connecting pulse explain the two positions; they do not mark damage along the corridor or an additional threatened source tile. The Switcher provisionally reuses A's accepted artwork but is named **Switcher** in the roster, Plans and Director. No new art or progression is involved.
 
-Try solo first, then **Switcher + B**. The pair keeps B's three-wide shove unchanged, allowing exchanges to change who occupies its already announced region. Build, checks and interpretation limits are in [experiment 004](../../.lore/work/games/borrowed-turns/experiments/004-switcher/record.md).
+Try solo first, then **Switcher + B**. The pair keeps B's three-wide shove unchanged, allowing exchanges to change who occupies its already announced region. Build, checks and interpretation limits are in [experiment 004](../../.lore/work/games/borrowed-turns/experiments/004-switcher.md).
 
 ## Holding and source-linked abilities
 
@@ -79,7 +79,7 @@ Full model-authored footprint markings remain authoritative. Rehearsal and previ
 
 Finite shadow cues complete independently of persistent idle/held loops. Gameplay input waits for finite feedback, not an arbitrary scene sleep or endless animation. Restart cancels old visual work. The model commits once on confirmation; animation never decides gameplay results.
 
-The earlier visual pilot does not establish enjoyment. [Experiment 003](../../.lore/work/games/borrowed-turns/experiments/003-active-opponents/record.md) records the accepted bargain, positive single-fight feedback and larger Stage. [Experiment 004](../../.lore/work/games/borrowed-turns/experiments/004-switcher/record.md) records the new Switcher solo/paired playtest.
+The earlier visual pilot does not establish enjoyment. [Experiment 003](../../.lore/work/games/borrowed-turns/experiments/003-active-opponents.md) records the accepted bargain, positive single-fight feedback and larger Stage. [Experiment 004](../../.lore/work/games/borrowed-turns/experiments/004-switcher.md) records the Switcher solo and paired trials.
 
 ## Theatre stage
 
@@ -189,7 +189,7 @@ for script in tests/run tests/stocked_opponents_run tests/stocked_routes_run \
 done
 ```
 
-The [opponent trial record](../../.lore/work/games/borrowed-turns/experiments/005-opponent-library/record.md) includes the frozen control comparison and the limits of this evidence.
+The [Opponent Library retrospective](../../.lore/work/games/borrowed-turns/experiments/005-opponent-library.md) includes the frozen control comparison and the limits of this evidence.
 
 - `model/encounter.gd`: authoritative legality, AP, armed/held state, exact intentions, nonmutating assessments and ordered resolution.
 - `ui/encounter_ui.gd`: native shell, selection/confirmation, input and presentation lifecycle. Enumerates candidate commands and assesses them; does not simulate geometry or damage.

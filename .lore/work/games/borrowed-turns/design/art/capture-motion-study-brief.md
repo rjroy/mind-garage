@@ -3,7 +3,7 @@ title: "Borrowed Turns: capture-motion study"
 date: 2026-07-02
 status: completed
 tags: [borrowed-turns, motion-study, shadow-puppets, visual-exploration]
-related: [.lore/work/games/borrowed-turns/design/art/visual-systems-direction.md, .lore/work/games/borrowed-turns/experiments/002-shadow-paper/record.md]
+related: [.lore/work/games/borrowed-turns/design/art/visual-systems-direction.md, .lore/work/games/borrowed-turns/experiments/002-shadow-paper.md]
 ---
 
 # Borrowed Turns: capture-motion study

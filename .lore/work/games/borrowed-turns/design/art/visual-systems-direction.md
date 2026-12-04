@@ -3,7 +3,7 @@ title: "Borrowed Turns: three visual systems"
 date: 2026-07-02
 status: draft
 tags: [borrowed-turns, art-direction, visual-exploration, shadow-puppets]
-related: [.lore/work/games/borrowed-turns/design/art/stage-components-brief.md, .lore/work/games/borrowed-turns/experiments/002-shadow-paper/record.md]
+related: [.lore/work/games/borrowed-turns/design/art/stage-components-brief.md, .lore/work/games/borrowed-turns/experiments/002-shadow-paper.md]
 ---
 
 # Borrowed Turns: three visual systems

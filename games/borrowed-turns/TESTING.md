@@ -1,6 +1,6 @@
 # Borrowed Turns checks
 
-Deterministic checks exercise the real `res://model/encounter.gd` with controlled, test-owned fixtures. They do not assert production tuning, enjoyment or novelty. Current rules and executed evidence are recorded in [experiment 003](../../.lore/work/games/borrowed-turns/experiments/003-active-opponents/record.md). Historical revision-02 contracts are not current requirements or another supported rules engine.
+Deterministic checks exercise the real `res://model/encounter.gd` with controlled, test-owned fixtures. They do not assert production tuning, enjoyment or novelty. The [Active Opponents retrospective](../../.lore/work/games/borrowed-turns/experiments/003-active-opponents.md) records how the current Capture/Shine rules were developed and tested. Historical revision-02 contracts are not current requirements or another supported rules engine.
 
 From repository root, with Godot 4.7.2 installed:
 
@@ -59,6 +59,16 @@ godot --headless --path games/borrowed-turns --script res://ui/board_comparison_
 ```
 
 The board-comparison name is historical; it protects Stage geometry, controls and ownership, not a choice of display modes. Reuse unchanged art/projection evidence unless those algorithms or inputs change. A default-content replay demonstrates one complete feasible fight but cannot establish enjoyable decisions or unavoidable damage.
+
+## Historical mechanical parity
+
+From the repository root, run the frozen replay comparison for Two pursuers, Switcher, and Switcher + B:
+
+```sh
+sh games/borrowed-turns/tests/historical-parity/run.sh
+```
+
+The [Opponent Library retrospective](../../.lore/work/games/borrowed-turns/experiments/005-opponent-library.md) records the baseline, prerequisites, and what the comparison covers.
 
 ## Evidence boundaries
 

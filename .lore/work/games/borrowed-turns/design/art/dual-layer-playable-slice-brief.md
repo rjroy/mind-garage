@@ -3,7 +3,7 @@ title: "Borrowed Turns: playable dual-layer slice"
 date: 2026-07-02
 status: draft
 tags: [borrowed-turns, playable-slice, standees, shadow-puppets]
-related: [.lore/work/games/borrowed-turns/design/art/visual-systems-direction.md, .lore/work/games/borrowed-turns/experiments/002-shadow-paper/record.md]
+related: [.lore/work/games/borrowed-turns/design/art/visual-systems-direction.md, .lore/work/games/borrowed-turns/experiments/002-shadow-paper.md]
 ---
 
 # Borrowed Turns: playable dual-layer slice

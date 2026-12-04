@@ -3,7 +3,7 @@ title: "Borrowed Turns: opponent shortlist"
 date: 2026-11-17
 status: draft
 tags: [game-design, borrowed-turns, opponents]
-related: [.lore/work/games/borrowed-turns/experiments/003-active-opponents/record.md]
+related: [.lore/work/games/borrowed-turns/experiments/003-active-opponents.md]
 ---
 
 # Opponent shortlist
